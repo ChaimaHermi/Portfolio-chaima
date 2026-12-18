@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chaima HERMI · Software Engineer</title>
+<meta name="claude:search" content="Bilingual French and English personal portfolio website of a software engineer working on web, mobile, AI agents, data pipelines and BI. Visitors browse experiences, projects, education, certificates and skills, and switch language with an FR/EN toggle. Dark tech hero with an animated network, powdered pink and sage palette, serif headings, a degree timeline and flip cards. Also called a CV website or developer portfolio.">
+<meta name="description" content="Chaima Hermi, Software Engineer : Web, Mobile, AI Agents, Data Pipelines & BI. De l'idée à la production.">
+<link rel="stylesheet" href="assets/vendor/fonts.css">
+<link rel="stylesheet" href="assets/vendor/icons.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ================= NAVIGATION ================= -->
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="logo">Chaima <i>H.</i></a>
+    <ul class="nav-links" id="links">
+      <li><a href="#journey"><span lang="fr">Parcours</span><span lang="en">Journey</span></a></li>
+      <li><a href="#about"><span lang="fr">À propos</span><span lang="en">About</span></a></li>
+      <li><a href="experiences.html"><span lang="fr">Expériences</span><span lang="en">Experience</span></a></li>
+      <li><a href="projets.html"><span lang="fr">Projets</span><span lang="en">Projects</span></a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#skills"><span lang="fr">Compétences</span><span lang="en">Skills</span></a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li class="lang"><button data-set="fr" class="active">FR</button><button data-set="en">EN</button></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Menu"><i class="ti ti-menu-2"></i></button>
+  </div>
+</nav>
+
+<!-- ================= ACCUEIL ================= -->
+<header class="hero" id="top">
+  <div class="dots"></div>
+  <canvas id="net"></canvas>
+  <div class="wrap">
+    <div>
+      <p class="kicker">// hello world</p>
+      <h1>Chaima <i>HERMI</i></h1>
+      <p class="role">Software Engineer: Web, Mobile, AI Agents, Data Pipelines &amp; BI</p>
+      <p class="type"><span id="typed"></span><span class="cursor">_</span></p>
+      <div class="tags">
+        <span class="tag-code">&lt;Flutter/&gt;</span>
+        <span class="tag-code">&lt;FastAPI/&gt;</span>
+        <span class="tag-code">&lt;React/&gt;</span>
+        <span class="tag-code">&lt;LangGraph/&gt;</span>
+        <span class="tag-code">&lt;Airflow/&gt;</span>
+        <span class="tag-code">&lt;Power BI/&gt;</span>
+      </div>
+      <div class="cta">
+        <a href="#experience" class="btn btn-rose"><i class="ti ti-sparkles"></i><span lang="fr">Voir mes projets</span><span lang="en">View my projects</span></a>
+        <a href="assets/cv/CV_Chaima_Hermi.pdf" class="btn btn-ghost" download><i class="ti ti-download"></i><span lang="fr">Télécharger mon CV</span><span lang="en">Download my CV</span></a>
+      </div>
+      <div class="hero-social">
+        <a href="https://linkedin.com/in/chaima-hermi" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a>
+        <a href="https://github.com/ChaimaHermi" target="_blank" rel="noopener" aria-label="GitHub"><i class="ti ti-brand-github"></i></a>
+        <a href="https://www.facebook.com/chaima.hermi.01/" target="_blank" rel="noopener" aria-label="Facebook"><i class="ti ti-brand-facebook"></i></a>
+        <a href="https://www.instagram.com/chaima_hermi/" target="_blank" rel="noopener" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a>
+        <a href="mailto:chaimahermi5@gmail.com" aria-label="E-mail"><i class="ti ti-mail"></i></a>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="arch"><img src="assets/img/chaima_photo.png" alt="Chaima Hermi"></div>
+      <div class="badge-float b1"><span class="ic" style="background:#E2ECE2;color:#3F5A43"><i class="ti ti-world"></i></span><div><strong>Mitacs Globalink</strong><span lang="fr">Sélection internationale</span><span lang="en">International selection</span></div></div>
+      <div class="badge-float b2"><span class="ic" style="background:#F3DDE1;color:#7A3B47"><i class="ti ti-school"></i></span><div><strong lang="fr">Ingénieure logiciel</strong><strong lang="en">Software engineer</strong><span lang="fr">Diplômée en 2026</span><span lang="en">Graduated in 2026</span></div></div>
+    </div>
+  </div>
+  <div class="scroll-hint">scroll ↓</div>
+</header>
+
+<!-- ================= PARCOURS (frise) ================= -->
+<section class="sec-coal" id="journey">
+  <div class="wrap">
+    <div class="j-head">
+      <div class="sec-head rv">
+        <p class="sec-num">// 01 / <span lang="fr">parcours</span><span lang="en">journey</span></p>
+        <h2 lang="fr">Un parcours construit <i>étape par étape</i></h2>
+        <h2 lang="en">A journey built <i>step by step</i></h2>
+        <p lang="fr">Mes diplômes, de la BI au génie logiciel.</p>
+        <p lang="en">My degrees, from BI to software engineering.</p>
+      </div>
+    </div>
+    <ol class="journey rv" id="jTrack" tabindex="0" aria-label="Parcours">
+        <li class="j-item j-dip" style="--i:0">
+          <span class="j-dot"><i class="ti ti-school"></i></span><span class="j-year">2020</span>
+          <div class="j-card">
+            <span class="j-type"><span lang="fr">Diplôme</span><span lang="en">Degree</span></span>
+            <h3 lang="fr">Baccalauréat Mathématiques</h3><h3 lang="en">High school diploma, Mathematics</h3>
+            <p class="j-pl">Lycée AbdAlhamid Ghazouani</p>
+            <p class="j-n" lang="fr">Mention Assez bien</p><p class="j-n" lang="en">With honors</p>
+            
+          </div>
+        </li>
+        <li class="j-item j-dip" style="--i:1">
+          <span class="j-dot"><i class="ti ti-school"></i></span><span class="j-year">2023</span>
+          <div class="j-card">
+            <span class="j-type"><span lang="fr">Diplôme</span><span lang="en">Degree</span></span>
+            <h3 lang="fr">Licence Business Computing, spécialité BI</h3><h3 lang="en">Bachelor's in Business Computing, BI major</h3>
+            <p class="j-pl">ISG Bizerte</p>
+            <p class="j-n" lang="fr">Mention Très bien</p><p class="j-n" lang="en">Highest honors</p>
+            
+          </div>
+        </li>
+        <li class="j-item j-dip" style="--i:2">
+          <span class="j-dot"><i class="ti ti-school"></i></span><span class="j-year">2026</span>
+          <div class="j-card">
+            <span class="j-type"><span lang="fr">Diplôme</span><span lang="en">Degree</span></span>
+            <h3 lang="fr">Ingénieure en génie logiciel</h3><h3 lang="en">Software engineering degree</h3>
+            <p class="j-pl">ISAMM · Manouba</p>
+            <p class="j-n" lang="fr">Mention Très bien</p><p class="j-n" lang="en">Highest honors</p>
+            
+          </div>
+        </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= CE QUE J'APPORTE ================= -->
+<section id="about" style="background:var(--ivory)">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="sec-num">// 02 / <span lang="fr">à propos</span><span lang="en">about</span></p>
+      <h2 lang="fr">Une ingénieure qui relie <i>IA, data et développement</i></h2>
+      <h2 lang="en">An engineer connecting <i>AI, data and software</i></h2>
+      <p class="lead" lang="fr">Mon fil rouge : transformer des données et des idées en produits qui fonctionnent vraiment, de la BI à l'IA générative.</p>
+      <p class="lead" lang="en">My common thread: turning data and ideas into products that actually work, from BI to generative AI.</p>
+    </div>
+    <div class="values">
+      <a class="val rv" href="experiences.html#kagat">
+        <span class="val-ic"><i class="ti ti-rocket"></i></span>
+        <h3 lang="fr">De l'idée à la production</h3><h3 lang="en">From idea to production</h3>
+        <p lang="fr">Je ne m'arrête pas au code : je mène un projet jusqu'à sa mise en ligne, avec ses versions et son suivi.</p><p lang="en">I don't stop at the code: I take a project all the way to release, with its versions and monitoring.</p>
+        <span class="val-go"><span lang="fr">Voir la preuve</span><span lang="en">See the proof</span> <i class="ti ti-arrow-down-right"></i></span>
+      </a>
+      <a class="val rv" href="experiences.html#brandai">
+        <span class="val-ic"><i class="ti ti-sparkles"></i></span>
+        <h3 lang="fr">L'IA au service du concret</h3><h3 lang="en">AI that serves real needs</h3>
+        <p lang="fr">J'intègre l'IA là où elle apporte une vraie valeur : agents, assistants et automatisation.</p><p lang="en">I bring AI in where it adds real value: agents, assistants and automation.</p>
+        <span class="val-go"><span lang="fr">Voir la preuve</span><span lang="en">See the proof</span> <i class="ti ti-arrow-down-right"></i></span>
+      </a>
+      <a class="val rv" href="experiences.html#elfouladh">
+        <span class="val-ic"><i class="ti ti-chart-bar"></i></span>
+        <h3 lang="fr">La donnée qui aide à décider</h3><h3 lang="en">Data that drives decisions</h3>
+        <p lang="fr">Je transforme des données dispersées en tableaux de bord fiables, pour piloter avec des chiffres clairs.</p><p lang="en">I turn scattered data into reliable dashboards, so decisions rest on clear numbers.</p>
+        <span class="val-go"><span lang="fr">Voir la preuve</span><span lang="en">See the proof</span> <i class="ti ti-arrow-down-right"></i></span>
+      </a>
+      <a class="val rv" href="experiences.html#bootcamp">
+        <span class="val-ic"><i class="ti ti-users"></i></span>
+        <h3 lang="fr">Apprendre vite, livrer en équipe</h3><h3 lang="en">Learn fast, deliver as a team</h3>
+        <p lang="fr">Sujets nouveaux, délais courts, travail en équipe : c'est là que je donne le meilleur.</p><p lang="en">New topics, tight deadlines, teamwork: that's where I do my best work.</p>
+        <span class="val-go"><span lang="fr">Voir la preuve</span><span lang="en">See the proof</span> <i class="ti ti-arrow-down-right"></i></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPÉRIENCES (aperçu) ================= -->
+<section class="sec-dark" id="experience">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="sec-num">// 03 / <span lang="fr">expériences</span><span lang="en">experience</span></p>
+      <h2 lang="fr">Des idées devenues <i>solutions</i></h2>
+      <h2 lang="en">Ideas turned into <i>solutions</i></h2>
+    </div>
+    <div class="xpv-grid">
+      <a class="xpv rv" href="experiences.html#kagat">
+        <div class="xpv-img"><img src="assets/img/kagat_equipe.jpg" alt="KAGAT" style="object-position:center 30%"></div>
+        <div class="xpv-b">
+          <p class="xpv-d"><span lang="fr">Juillet 2026 → Octobre 2026</span><span lang="en">July 2026 → October 2026</span></p>
+          <h3>KAGAT</h3>
+          <p class="xpv-o">UQAM · Mitacs Globalink</p>
+          <p lang="fr">Application mobile d'évaluation des élèves, hors ligne, publiée sur Google Play.</p><p lang="en">Offline student assessment mobile app, live on Google Play.</p>
+          <span class="xpv-go"><span lang="fr">Voir le détail</span><span lang="en">See details</span> <i class="ti ti-arrow-right"></i></span>
+        </div>
+      </a>
+      <a class="xpv rv" href="experiences.html#brandai">
+        <div class="xpv-img"><img src="assets/img/brandai_talan.jpg" alt="Brand AI" style="object-position:center 68%"></div>
+        <div class="xpv-b">
+          <p class="xpv-d"><span lang="fr">Mars 2026 → Juin 2026</span><span lang="en">March 2026 → June 2026</span></p>
+          <h3>Brand AI</h3>
+          <p class="xpv-o">Talan · <span lang="fr">Projet de fin d'études</span><span lang="en">Final-year project</span></p>
+          <p lang="fr">Plateforme d'IA générative multi-agents, de l'idée à la présence digitale.</p><p lang="en">Multi-agent generative AI platform, from idea to digital presence.</p>
+          <span class="xpv-go"><span lang="fr">Voir le détail</span><span lang="en">See details</span> <i class="ti ti-arrow-right"></i></span>
+        </div>
+      </a>
+      <a class="xpv rv" href="experiences.html#bootcamp">
+        <div class="xpv-img"><img src="assets/img/bootcamp_equipe.jpg" alt="Bootcamp Data &amp; AI" style="object-position:center 30%"></div>
+        <div class="xpv-b">
+          <p class="xpv-d"><span lang="fr">Février 2026</span><span lang="en">February 2026</span></p>
+          <h3>Bootcamp Data &amp; AI</h3>
+          <p class="xpv-o">Talan · <span lang="fr">En équipe</span><span lang="en">Team</span></p>
+          <p lang="fr">4 projets IA livrés en équipe, un par semaine.</p><p lang="en">4 AI projects delivered as a team, one per week.</p>
+          <span class="xpv-go"><span lang="fr">Voir le détail</span><span lang="en">See details</span> <i class="ti ti-arrow-right"></i></span>
+        </div>
+      </a>
+      <a class="xpv rv" href="experiences.html#trust">
+        <div class="xpv-img"><img src="assets/img/summercamp_pitch.jpg" alt="Trust Response" style="object-position:center 40%"></div>
+        <div class="xpv-b">
+          <p class="xpv-d"><span lang="fr">Juillet 2025 → Août 2025</span><span lang="en">July 2025 → August 2025</span></p>
+          <h3>Trust Response</h3>
+          <p class="xpv-o">Talan SummerCamp · <span lang="fr">En équipe</span><span lang="en">Team</span></p>
+          <p lang="fr">PoC d'IA pour répondre plus vite aux appels d'offres, pitché devant les Heads of Talan.</p><p lang="en">AI PoC to answer tenders faster, pitched to Talan's Heads.</p>
+          <span class="xpv-go"><span lang="fr">Voir le détail</span><span lang="en">See details</span> <i class="ti ti-arrow-right"></i></span>
+        </div>
+      </a>
+      <a class="xpv rv" href="experiences.html#majesteye">
+        <div class="xpv-img"><img src="assets/img/majesteye.jpg" alt="MajestEYE" style="object-position:20% 85%"></div>
+        <div class="xpv-b">
+          <p class="xpv-d"><span lang="fr">Juillet 2024 → Août 2024</span><span lang="en">July 2024 → August 2024</span></p>
+          <h3>MajestEYE</h3>
+          <p class="xpv-o"><span lang="fr">Stage BI</span><span lang="en">BI internship</span></p>
+          <p lang="fr">Data warehouse et tableaux de bord Power BI pour les ventes pharmaceutiques.</p><p lang="en">Data warehouse and Power BI dashboards for pharmaceutical sales.</p>
+          <span class="xpv-go"><span lang="fr">Voir le détail</span><span lang="en">See details</span> <i class="ti ti-arrow-right"></i></span>
+        </div>
+      </a>
+      <a class="xpv rv" href="experiences.html#elfouladh">
+        <div class="xpv-img"><img src="assets/img/elfouladh_isg.jpg" alt="ELFOULADH" style="object-position:center 12%"><span class="xpv-logo"><img src="assets/img/logo_elfouladh.png" alt="Logo ELFOULADH"></span></div>
+        <div class="xpv-b">
+          <p class="xpv-d"><span lang="fr">Février 2023 → Juin 2023</span><span lang="en">February 2023 → June 2023</span></p>
+          <h3>ELFOULADH</h3>
+          <p class="xpv-o"><span lang="fr">Développeur BI</span><span lang="en">BI Developer</span></p>
+          <p lang="fr">Plateforme décisionnelle : ETL automatisé, data warehouse et Power BI.</p><p lang="en">Decision-support platform: automated ETL, data warehouse and Power BI.</p>
+          <span class="xpv-go"><span lang="fr">Voir le détail</span><span lang="en">See details</span> <i class="ti ti-arrow-right"></i></span>
+        </div>
+      </a>
+    </div>
+    <div class="xpv-all rv"><a href="experiences.html" class="btn btn-ghost"><span lang="fr">Voir toutes les expériences en détail</span><span lang="en">See all experiences in detail</span> <i class="ti ti-arrow-right"></i></a></div>
+  </div>
+</section>
+
+<!-- ================= PROJETS ACADÉMIQUES (aperçu) ================= -->
+<section class="sec-coal" id="projects">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="sec-num">// 04 / <span lang="fr">projets académiques</span><span lang="en">academic projects</span></p>
+      <h2 lang="fr">Apprendre en <i>construisant</i></h2>
+      <h2 lang="en">Learning by <i>building</i></h2>
+    </div>
+    <div class="pjv-grid">
+      <a class="pjv pj-ai rv" href="projets.html#rag">
+        <span class="pj-ic"><i class="ti ti-message-chatbot"></i></span>
+        <h3 lang="fr">Assistant RAG d'orientation post-bac</h3><h3 lang="en">Post-baccalaureate orientation RAG assistant</h3>
+        <p lang="fr">Assistant RAG qui répond à partir du guide d'orientation tunisien.</p><p lang="en">A RAG assistant that answers from Tunisia's university orientation guide.</p>
+        <span class="xpv-go"><span lang="fr">Voir le projet</span><span lang="en">See the project</span> <i class="ti ti-arrow-right"></i></span>
+      </a>
+      <a class="pjv pj-qa rv" href="projets.html#ettaba">
+        <span class="pj-ic"><i class="ti ti-checklist"></i></span>
+        <h3 lang="fr">Audit qualité logicielle : projet ETTABA</h3><h3 lang="en">Software quality audit: ETTABA project</h3>
+        <p lang="fr">Démarche qualité complète (DMAIC) appliquée à une application web Angular / Spring Boot.</p><p lang="en">A full quality process (DMAIC) applied to an Angular / Spring Boot web app.</p>
+        <span class="xpv-go"><span lang="fr">Voir le projet</span><span lang="en">See the project</span> <i class="ti ti-arrow-right"></i></span>
+      </a>
+      <a class="pjv pj-mobile rv" href="projets.html#greenshop">
+        <span class="pj-ic"><i class="ti ti-device-mobile"></i></span>
+        <h3 lang="fr">Green Shop : application e-commerce</h3><h3 lang="en">Green Shop: e-commerce app</h3>
+        <p lang="fr">Application mobile de gestion d'e-commerce, notre première expérience Flutter.</p><p lang="en">A mobile e-commerce management app, our first Flutter project.</p>
+        <span class="xpv-go"><span lang="fr">Voir le projet</span><span lang="en">See the project</span> <i class="ti ti-arrow-right"></i></span>
+      </a>
+      <a class="pjv pj-web rv" href="projets.html#mern">
+        <span class="pj-ic"><i class="ti ti-school"></i></span>
+        <h3 lang="fr">Plateforme de gestion du parcours ingénieur à l'ISAMM</h3><h3 lang="en">ISAMM engineering track management platform</h3>
+        <p lang="fr">Plateforme web complète pour gérer le parcours des élèves ingénieurs, réalisée sur une année.</p><p lang="en">A full web platform to manage engineering students' track, built over a year.</p>
+        <span class="xpv-go"><span lang="fr">Voir le projet</span><span lang="en">See the project</span> <i class="ti ti-arrow-right"></i></span>
+      </a>
+    </div>
+    <div class="xpv-all rv"><a href="projets.html" class="btn btn-ghost"><span lang="fr">Voir les 9 projets</span><span lang="en">See all 9 projects</span> <i class="ti ti-arrow-right"></i></a></div>
+  </div>
+</section>
+
+<!-- ================= CERTIFICATIONS ================= -->
+<section class="sec-paper" id="certifications">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="sec-num">// 05 / certifications</p>
+      <h2 lang="fr">Certifications <i>vérifiables</i></h2>
+      <h2 lang="en">Verifiable <i>certifications</i></h2>
+    </div>
+    <div class="certs">
+      <article class="cert rv">
+        <div class="cert-logo c-cisco"><span>CISCO</span><img src="assets/certs/cisco_ccna_itn.png" alt="Cisco" onerror="this.remove()"></div>
+        <div class="cert-b">
+          <h3>CCNA: Introduction to Networks</h3>
+          <p class="cert-i">Cisco</p>
+          <p class="cert-d"><span lang="fr">Émise en févr. 2025</span><span lang="en">Issued Feb 2025</span></p>
+          
+          <a href="https://www.credly.com/badges/29e0baee-83fa-46f0-bd17-040103fb920b/linked_in_profile" target="_blank" rel="noopener" class="cert-link"><span lang="fr">Afficher le diplôme</span><span lang="en">Show credential</span> <i class="ti ti-external-link"></i></a>
+        </div>
+      </article>
+      <article class="cert rv">
+        <div class="cert-logo c-cisco"><span>CISCO</span><img src="assets/certs/cisco_ccna_srwe.png" alt="Cisco" onerror="this.remove()"></div>
+        <div class="cert-b">
+          <h3>CCNA: Switching, Routing, and Wireless Essentials</h3>
+          <p class="cert-i">Cisco</p>
+          <p class="cert-d"><span lang="fr">Émise en févr. 2025</span><span lang="en">Issued Feb 2025</span></p>
+          
+          <a href="https://www.credly.com/badges/a6ccfd7b-9250-44ec-a021-cae92f60c119/linked_in_profile" target="_blank" rel="noopener" class="cert-link"><span lang="fr">Afficher le diplôme</span><span lang="en">Show credential</span> <i class="ti ti-external-link"></i></a>
+        </div>
+      </article>
+      <article class="cert rv">
+        <div class="cert-logo c-nvidia"><span>NVIDIA</span><img src="assets/certs/nvidia_dli.png" alt="NVIDIA · Deep Learning Institute" onerror="this.remove()"></div>
+        <div class="cert-b">
+          <h3>Fundamentals of Accelerated Data Science</h3>
+          <p class="cert-i">NVIDIA · Deep Learning Institute</p>
+          <p class="cert-d"><span lang="fr">Émise en avr. 2024</span><span lang="en">Issued Apr 2024</span></p>
+          <p class="cert-id"><span lang="fr">Identifiant</span><span lang="en">Credential ID</span> : wGXygQpRS7-CGsldYJxXNQ</p>
+          <a href="https://learn.nvidia.com/certificates?id=wGXygQpRS7-CGsldYJxXNQ" target="_blank" rel="noopener" class="cert-link"><span lang="fr">Afficher le diplôme</span><span lang="en">Show credential</span> <i class="ti ti-external-link"></i></a>
+          
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= COMPÉTENCES ================= -->
+<section class="sec-coal" id="skills">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="sec-num">// 06 / <span lang="fr">compétences</span><span lang="en">skills</span></p>
+      <h2 lang="fr">Ma <i>boîte à outils</i></h2>
+      <h2 lang="en">My <i>toolbox</i></h2>
+    </div>
+    <div class="skills">
+      <div class="sk w2 rv"><i class="ti ti-robot ic"></i><h3 lang="fr">IA générative</h3><h3 lang="en">Generative AI</h3><div class="stack"><span class="bdg b-dark">LLMs</span><span class="bdg b-dark">LangGraph</span><span class="bdg b-dark">LangChain</span><span class="bdg b-dark">RAG</span><span class="bdg b-dark">MCP Servers</span><span class="bdg b-dark">LLM-as-a-Judge</span><span class="bdg b-dark">LangSmith</span></div></div>
+      <div class="sk w2 rv"><i class="ti ti-chart-bar ic"></i><h3 lang="fr">BI et analyse</h3><h3 lang="en">BI and analytics</h3><div class="stack"><span class="bdg b-dark">Power BI</span><span class="bdg b-dark">DAX</span><span class="bdg b-dark">Power Query</span><span class="bdg b-dark">Excel</span><span class="bdg b-dark">SQL</span><span class="bdg b-dark">KPIs</span></div></div>
+      <div class="sk w2 rv"><i class="ti ti-transform ic"></i><h3 lang="fr">ETL et data warehouse</h3><h3 lang="en">ETL and data warehousing</h3><div class="stack"><span class="bdg b-dark">ETL</span><span class="bdg b-dark">SSIS</span><span class="bdg b-dark">Apache Airflow</span><span class="bdg b-dark">Data Warehousing</span><span class="bdg b-dark">Snowflake schema</span><span class="bdg b-dark">Stored procedures</span></div></div>
+      <div class="sk w2 rv"><i class="ti ti-database ic"></i><h3 lang="fr">Bases de données</h3><h3 lang="en">Databases</h3><div class="stack"><span class="bdg b-dark">PostgreSQL</span><span class="bdg b-dark">SQL Server</span><span class="bdg b-dark">Oracle</span><span class="bdg b-dark">SQLite</span><span class="bdg b-dark">MongoDB</span><span class="bdg b-dark">ChromaDB</span><span class="bdg b-dark">FAISS</span></div></div>
+      <div class="sk rv"><i class="ti ti-server ic"></i><h3>Backend</h3><div class="stack"><span class="bdg b-dark">Python</span><span class="bdg b-dark">FastAPI</span><span class="bdg b-dark">Flask</span><span class="bdg b-dark">Node.js</span><span class="bdg b-dark">Spring Boot</span><span class="bdg b-dark">REST API</span><span class="bdg b-dark">Microservices</span></div></div>
+      <div class="sk rv"><i class="ti ti-device-mobile ic"></i><h3 lang="fr">Frontend et mobile</h3><h3 lang="en">Frontend and mobile</h3><div class="stack"><span class="bdg b-dark">React.js</span><span class="bdg b-dark">TypeScript</span><span class="bdg b-dark">JavaScript</span><span class="bdg b-dark">Tailwind CSS</span><span class="bdg b-dark">Flutter</span><span class="bdg b-dark">Firebase</span></div></div>
+      <div class="sk rv"><i class="ti ti-cloud-upload ic"></i><h3 lang="fr">DevOps et cloud</h3><h3 lang="en">DevOps and cloud</h3><div class="stack"><span class="bdg b-dark">Docker</span><span class="bdg b-dark">CI/CD</span><span class="bdg b-dark">GitHub Actions</span><span class="bdg b-dark">Linux</span><span class="bdg b-dark">Azure</span><span class="bdg b-dark">OVHcloud</span><span class="bdg b-dark">Vercel</span><span class="bdg b-dark">Sentry</span><span class="bdg b-dark">Google Play Console</span></div></div>
+      <div class="sk rv"><i class="ti ti-checklist ic"></i><h3 lang="fr">Méthodes et qualité</h3><h3 lang="en">Methods and quality</h3><div class="stack"><span class="bdg b-dark">Agile Scrum</span><span class="bdg b-dark">Kanban</span><span class="bdg b-dark">CRISP-DM</span><span class="bdg b-dark">SonarQube</span><span class="bdg b-dark">ISO 25010</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ON EN PARLE ================= -->
+<section style="background:var(--ivory)" id="press">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="sec-num">// 07 / <span lang="fr">on en parle</span><span lang="en">in the news</span></p>
+      <h2 lang="fr">Mis à la une par <i>l'UQAM</i></h2>
+      <h2 lang="en">Featured by <i>UQAM</i></h2>
+    </div>
+    <div class="press">
+      <a class="pr feat rv" href="https://education.uqam.ca/a-la-une/deux-etudiantes-internationales-developpent-application-faciliter-evaluation-eleves-milieux-defavorises/" target="_blank" rel="noopener">
+        <img class="pr-photo" src="assets/img/uqam_article.jpg" alt="Article de l'UQAM sur Chaima Hermi et Ghada Laouini">
+        <div class="pr-b">
+          <span class="src"><i class="ti ti-news"></i> education.uqam.ca · <span lang="fr">Article</span><span lang="en">Article</span></span>
+          <span class="pr-go"><span lang="fr">Lire l'article</span><span lang="en">Read the article</span> <i class="ti ti-arrow-up-right"></i></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="sec-dark contact" id="contact">
+  <div class="wrap rv">
+    <p class="sec-num">// 08 / contact</p>
+    <h2 lang="fr">Une idée ? <i>Construisons-la.</i></h2>
+    <h2 lang="en">Got an idea? <i>Let's build it.</i></h2>
+    <p lang="fr">Poste en CDI, mission freelance ou simple question : écrivez-moi, je réponds rapidement avec un plan clair.</p>
+    <p lang="en">A full-time role, a freelance project or a simple question: write to me, I'll reply quickly with a clear plan.</p>
+    <div class="cta">
+      <a href="mailto:chaimahermi5@gmail.com" class="btn btn-rose"><i class="ti ti-mail"></i><span lang="fr">M'écrire</span><span lang="en">Email me</span></a>
+      <a href="assets/cv/CV_Chaima_Hermi.pdf" class="btn btn-ghost" download><i class="ti ti-download"></i><span lang="fr">Télécharger mon CV</span><span lang="en">Download my CV</span></a>
+    </div>
+    <div class="contact-list">
+      <a href="mailto:chaimahermi5@gmail.com"><i class="ti ti-mail"></i><span>chaimahermi5@gmail.com</span></a>
+      <a href="https://linkedin.com/in/chaima-hermi" target="_blank" rel="noopener"><i class="ti ti-brand-linkedin"></i><span>linkedin.com/in/chaima-hermi</span></a>
+      <a href="https://github.com/ChaimaHermi" target="_blank" rel="noopener"><i class="ti ti-brand-github"></i><span>github.com/ChaimaHermi</span></a>
+      <a href="https://www.facebook.com/chaima.hermi.01/" target="_blank" rel="noopener"><i class="ti ti-brand-facebook"></i><span>Facebook</span></a>
+      <a href="https://www.instagram.com/chaima_hermi/" target="_blank" rel="noopener"><i class="ti ti-brand-instagram"></i><span>Instagram</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Chaima HERMI · <span lang="fr">De l'idée à la production</span><span lang="en">From idea to production</span></footer>
+
+<!-- Visionneuse d'images -->
+<div class="lb" id="lb"><button aria-label="Fermer">×</button><img alt=""></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
