@@ -82,8 +82,8 @@ html[data-lang="en"] [lang="fr"]:not(html){display:none!important}
 .portrait .arch{width:min(270px,80vw);aspect-ratio:4/5;border-radius:200px 200px 26px 26px;overflow:hidden;border:6px solid var(--coal);box-shadow:0 0 0 1px var(--line-dark)}
 .portrait .arch img{width:100%;height:100%;object-fit:cover}
 .portrait .badge-float{position:absolute;background:var(--ivory);color:var(--ink);border-radius:14px;padding:10px 14px;font-size:13px;display:flex;gap:10px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.35);animation:float 5s ease-in-out infinite}
-.portrait .b1{left:-46px;top:16%}
-.portrait .b2{right:-40px;bottom:14%;animation-delay:-2.5s}
+.portrait .b1{left:-70px;top:-30px}
+.portrait .b2{right:-60px;bottom:-24px;animation-delay:-2.5s}
 .badge-float .ic{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:15px}
 .badge-float strong{display:block;font-size:14px}
 @keyframes float{50%{transform:translateY(-10px)}}
@@ -376,8 +376,8 @@ footer{background:var(--night);color:#77737C;text-align:center;font-family:var(-
   .sk{padding:16px}
   .tile .big{font-size:42px}
   .portrait .arch{width:240px}
-  .portrait .b1{top:-16px;left:-34px}
-  .portrait .b2{bottom:-16px;right:-34px}
+  .portrait .b1{top:-34px;left:-34px}
+  .portrait .b2{bottom:-26px;right:-34px}
   .badge-float{padding:8px 11px;font-size:12px}
   .hero{padding-top:100px}
 }
@@ -409,7 +409,7 @@ footer{background:var(--night);color:#77737C;text-align:center;font-family:var(-
 .next-cta h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.4vw,38px);margin-bottom:20px}
 .next-cta h2 i{color:var(--rose)}
 @media (max-width:980px){.xpv-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:760px){.xpv-grid{grid-template-columns:1fr}.xpv-img{height:140px}.page-top{padding-top:96px}}
+@media (max-width:760px){.xpv-grid{grid-template-columns:1fr}.page-top{padding-top:96px}}
 
 /* Photos claires : badges sous la photo, logos */
 .xp-logo,.xpv-logo{position:absolute;z-index:2;background:#fff;border-radius:14px;padding:6px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
